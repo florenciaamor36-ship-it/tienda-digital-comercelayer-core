@@ -1,0 +1,14 @@
+{
+  "products": [
+    { "id": "kit-cortadora-patillera", "name": "Kit de cortadora + patillera", "category": "Barbería", "description": "Combo de barbería. Consultá el modelo, precio vigente y disponibilidad.", "icon": "✂️", "price": null, "currency": "ARS", "badge": "Más buscado", "stock": "A confirmar", "featured": 10 },
+    { "id": "afeitadora-vgr-348", "name": "Afeitadora VGR V-348", "category": "Barbería", "description": "Afeitadora compacta de doble cabezal. Precio y stock a confirmar.", "icon": "🪒", "price": null, "currency": "ARS", "stock": "A confirmar", "featured": 9 },
+    { "id": "trimmer-vgr", "name": "Máquina de corte VGR", "category": "Barbería", "description": "Consultá los modelos disponibles de clipper y trimmer.", "icon": "💈", "price": null, "currency": "ARS", "stock": "A confirmar", "featured": 8 },
+    { "id": "kit-barberia", "name": "Kit profesional de barbería", "category": "Barbería", "description": "Herramientas y accesorios de peluquería. Consultá opciones.", "icon": "🧰", "price": null, "currency": "ARS", "stock": "A confirmar", "featured": 7 },
+    { "id": "auriculares", "name": "Auriculares", "category": "Tecnología", "description": "Opciones con cable y Bluetooth. Modelo y compatibilidad a confirmar.", "icon": "🎧", "price": null, "currency": "ARS", "stock": "A confirmar", "featured": 6 },
+    { "id": "cables-adaptadores", "name": "Cables y adaptadores", "category": "Tecnología", "description": "USB-C, Lightning y adaptadores. Confirmá el modelo que necesitás.", "icon": "🔌", "price": null, "currency": "ARS", "stock": "A confirmar", "featured": 5 },
+    { "id": "parlante-bluetooth", "name": "Parlante Bluetooth", "category": "Tecnología", "description": "Consultá tamaños, características y disponibilidad.", "icon": "🔊", "price": null, "currency": "ARS", "stock": "A confirmar", "featured": 4 },
+    { "id": "luces-led", "name": "Luces decorativas LED", "category": "Hogar y Navidad", "description": "Guirnaldas decorativas. Consultá largo, cantidad y stock.", "icon": "✨", "price": null, "currency": "ARS", "stock": "A confirmar", "featured": 3 },
+    { "id": "adornos-navidad", "name": "Adornos de Navidad", "category": "Hogar y Navidad", "description": "Estrellas, esferas y adornos sujetos a disponibilidad.", "icon": "🎄", "price": null, "currency": "ARS", "stock": "A confirmar", "featured": 2 },
+    { "id": "arbol-navidad", "name": "Árbol de Navidad", "category": "Hogar y Navidad", "description": "Diferentes tamaños y modelos. Consultá opciones disponibles.", "icon": "🎁", "price": null, "currency": "ARS", "stock": "A confirmar", "featured": 1 }
+  ]
+}
