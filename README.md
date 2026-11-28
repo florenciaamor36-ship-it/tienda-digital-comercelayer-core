@@ -1,50 +1,41 @@
-# Commerce Layer Demo Store `core`
+# La Clave Argentina — tienda online
 
-This Demo Store is a completely static ecommerce solution (with SSR capability) powered by Commerce Layer. The store is full-featured and fully operational, with no third-party services required. You can easily tailor your own with different levels of customization. Keep reading to learn more.
+Tienda estática basada en **Commerce Layer Demo Store Core** (MIT), adaptada para cargar productos desde un archivo JSON y recibir consultas de compra por WhatsApp. La página principal conserva un catálogo, búsqueda, categorías, orden por precio, fichas de producto y carrito.
 
-> The Demo Store project consists of [two repositories](#how-it-works), this one contains the source code.
+## Productos
 
-## What is Commerce Layer?
+Editá `packages/website/data/json/tienda-products.json`. El sitio genera las categorías desde los artículos del archivo.
 
-[Commerce Layer](https://commercelayer.io/) is a multi-market commerce API and order management system that lets you add global shopping capabilities to any website, mobile app, chatbot, wearable, voice, or IoT device, with ease. Compose your stack with the best-of-breed tools you already mastered and love. Make any experience shoppable, anywhere, through a blazing-fast, enterprise-grade, and secure API.
+Campos por producto:
 
-## Table of contents
+- `id`: identificador único, sin espacios.
+- `name`: nombre visible.
+- `category`: categoría visible y filtro.
+- `description`: descripción corta.
+- `price`: número para mostrar un precio; `null` para mostrar “Consultar precio”.
+- `currency`: código de moneda, normalmente `ARS`.
+- `image`: URL pública opcional de imagen; si no hay imagen se muestra `icon`.
+- `icon`: emoji opcional de reemplazo visual.
+- `badge`, `stock`, `featured`: textos/prioridad opcionales.
 
-- [How it works](#how-it-works)
-- [Getting started](#getting-started)
-- [Need help?](#need-help)
-- [License](#license)
+Validá el JSON antes de subir cambios. Los precios, stock y envíos publicados son responsabilidad de quien edite el catálogo.
 
-## How it works
+## WhatsApp
 
-The Demo Store project consists of two repositories that you can leverage to build your own store, based on the amount of customization you need to add:
+El destino se configura en `packages/website/data/json/tienda-config.json` usando `whatsappPhone` en formato internacional, solo números y sin `+`. Revisalo antes de divulgar el enlace. El carrito arma un mensaje con productos, cantidades, nombre y código postal; no cobra ni registra pedidos en un servidor.
 
-- [`demo-store`](https://github.com/commercelayer/demo-store)
+## Publicación
 
-  This is a **GitHub template** that uses the below-mentioned `demo-store-core` as a [git submodule](https://git-scm.com/book/en/v2/Git-Tools-Submodules). If you're happy with the features and the look and feel of the Commerce Layer Demo Store we suggest you follow this path. You won't have to care about the whole source code and you'll be free to focus just on [your data and content](#customization). On top of that, you'll get free updates with almost no risk just by running:
+GitHub Actions compila una exportación estática al actualizar `main` y la publica en GitHub Pages. El despliegue actual está configurado en:
 
-  ```sh
-  git submodule update --remote
-  npm install
-  ```
+`https://florenciaamor36-ship-it.github.io/tienda-digital-comercelayer-core/`
 
-- [`demo-store-core`](https://github.com/commercelayer/demo-store-core)
+El dominio propio se puede conectar en GitHub Pages cuando se apruebe esta versión.
 
-  This repository contains the source code. If you need to fully customize your store (behavior, UI, UX, etc.) you just have to fork this repo and create your own. **This is also the way to contribute.**
+## Límites
 
-  > :warning: Please note that if you follow this path and start diverging too much from the original source code the risk is to lose all future updates or not be able to replicate them.
+Esta versión no incluye pagos online, inventario sincronizado, cálculo automático de envíos, panel de administración ni tracking del correo. Para no sumar costos de backend, la compra se consulta manualmente por WhatsApp.
 
-## Getting started
+## Licencias y créditos
 
-To get started please refer to the [documentation](https://github.com/commercelayer/demo-store) located at `demo-store` repository.
-
-## Need help?
-
-- Join [Commerce Layer's Discord community](https://discord.gg/commercelayer).
-- Open a new [Q&A discussion](https://github.com/commercelayer/demo-store-core/discussions/categories/q-a)
-- Ping us on [Bluesky](https://bsky.app/profile/commercelayer.io), [X (formerly Twitter)](https://x.com/commercelayer), or [LinkedIn](https://www.linkedin.com/company/commerce-layer).
-- Is there a bug? Create an [issue](https://github.com/commercelayer/demo-store-core/issues) on this repository.
-
-## License
-
-This repository is published under the [MIT](LICENSE) license.
+Este repositorio es una adaptación de [commercelayer/demo-store-core](https://github.com/commercelayer/demo-store-core), distribuido bajo MIT. Se conserva el archivo `LICENSE` original. También se conservan los avisos de licencias de dependencias y componentes de terceros. La tienda no está afiliada a Mercado Libre ni copia su código o identidad.
